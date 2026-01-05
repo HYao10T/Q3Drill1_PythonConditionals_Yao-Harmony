@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+        <link rel="stylesheet" href="style.css" />
+    <title>DRILL #1: Conditional Statements in Python</title>
+</head>
+             <div id="grades">
+                    <h3>Simple Average Finder</h3>
+                    <!-- SCIENCE -->
+                    <label>Science</label>
+                    <input type="textbox" id="sci" placeholder="enter grade">
+                    <!-- ENGLISH -->
+                    <label>English</label>
+                    <input type="textbox" id="eng" placeholder="enter grade">
+                    <!-- ICT -->
+                    <label>ICT</label>
+                    <input type="textbox" id="ict" placeholder="enter grade"><br>
+                    <!-- MATH -->
+                    <label>Math</label>
+                    <input type="textbox" id="math" placeholder="enter grade"> 
+                    <!-- FILIPINO -->
+                    <label>Filipino</label>
+                    <input type="textbox" id="fili" placeholder="enter grade">  
+                    <!-- PE -->
+                    <label>PE</label>
+                    <input type="textbox" id="pe" placeholder="enter grade">  
+                </div>
+                
+                    <br><br>
+
+                    <button type="button" id="button" py-click="getting_info">Calculate GWA</button> <button  onClick="window.location.reload()">Refresh</button>
+    
+                    <br><br>
+                      <div id="output"></div> 
+            </form>
+        </div>
+        <py-script src="main.py"></py-script>
+    </body>
+</html>
