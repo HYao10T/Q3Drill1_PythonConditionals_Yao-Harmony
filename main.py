@@ -18,9 +18,9 @@ def getting_info(e):
     total_average = sci + eng + ict + math + fili + pe
     calculate = ((sub1*sci)+(sub2*eng)+(sub3*ict)+(sub4*math)+(sub5*fili)+(sub6*pe)) / (total_average) 
 
-    display(calculate, target="output")
+    display(calculate, target="output") 
 
-    if total_average <= 75:
+    if calculate >= 75:
             display(f'You passed!', target='output')
     else:
             display(f'You failed!', target='output')
